@@ -45,9 +45,9 @@
   .brand{
     display:block;
     position:relative;
-    margin:12px 18px calc(14px + env(safe-area-inset-bottom,0px));
+    margin:8px 18px calc(8px + env(safe-area-inset-bottom,0px));
     background:linear-gradient(180deg,var(--navy-2) 0%,var(--navy) 100%);
-    padding:12px 16px 13px;
+    padding:10px 16px 8px;
     border-radius:22px;
     text-align:center;
     text-decoration:none;
@@ -61,11 +61,11 @@
     display:block;
     width:98px;
     height:auto;
-    margin:11px auto 0;
+    margin:5px auto 0;
     filter:drop-shadow(0 2px 6px rgba(0,0,0,.35));
   }
   h1{
-    margin:4px 0 0;
+    margin:2px 0 0;
     font-size:22px;
     font-weight:800;
     letter-spacing:.14em;
@@ -79,7 +79,7 @@
     justify-content:center;
     gap:8px;
     margin:0;
-    padding:11px 12px;
+    padding:9px 12px;
     border-radius:14px;
     background:var(--kakao);
     color:var(--kakao-ink);
@@ -95,8 +95,8 @@
     flex-direction:column;
     align-items:center;
     gap:2px;
-    margin:0 auto 9px;
-    padding:7px 14px 8px;
+    margin:0 auto 7px;
+    padding:5px 14px 6px;
     border-radius:14px;
     border:1px solid rgba(200,164,93,.6);
     background:rgba(200,164,93,.16);
@@ -115,7 +115,7 @@
   }
   .brand-note{
     display:block;
-    margin-top:5px;
+    margin-top:3px;
     font-size:12.5px;
     font-weight:500;
     line-height:1.35;
@@ -124,7 +124,7 @@
   /* ── 본문 ── */
   main{
     flex:1;
-    padding:10px 18px 2px;
+    padding:8px 18px 0;
   }
   .call-btn{
     display:flex;
@@ -133,7 +133,7 @@
     align-items:baseline;
     column-gap:8px;
     row-gap:2px;
-    padding:15px 12px 14px;
+    padding:11px 12px 10px;
     border-radius:18px;
     text-decoration:none;
     color:var(--navy);
@@ -155,22 +155,22 @@
   }
   .call-btn .act{font-size:clamp(16px,4.6vw,19px);font-weight:700;white-space:nowrap;}
   .call-hint{
-    margin:7px 0 0;
+    margin:3px 0 0;
     text-align:center;
-    font-size:13.5px;
+    font-size:12.5px;
     line-height:1.35;
     color:var(--muted);
   }
   .card{
-    margin-top:10px;
-    padding:13px 16px 11px;
+    margin-top:8px;
+    padding:9px 16px 8px;
     background:var(--card);
     border:1px solid var(--line);
     border-radius:18px;
     box-shadow:0 3px 12px rgba(14,31,58,.06);
   }
   .card h2{
-    margin:0 0 5px;
+    margin:0 0 2px;
     display:flex;
     align-items:center;
     gap:6px;
@@ -185,7 +185,7 @@
     justify-content:space-between;
     align-items:baseline;
     gap:10px;
-    padding:7px 2px;
+    padding:5px 2px;
     font-size:16px;
     line-height:1.35;
   }
@@ -194,14 +194,14 @@
   .hours dd{margin:0;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;text-align:right;}
   .hours dd.off{color:#7C8698;font-weight:700;}
   .addr{
-    margin:0 0 6px;
+    margin:0 0 4px;
     font-size:16.5px;
     font-weight:700;
     line-height:1.45;
     color:var(--ink);
   }
   .addr-hint{
-    margin:0 0 9px;
+    margin:0 0 7px;
     font-size:13px;
     font-weight:500;
     line-height:1.35;
@@ -212,7 +212,7 @@
     justify-content:center;
     align-items:center;
     gap:6px;
-    padding:10px 12px;
+    padding:8px 12px;
     border-radius:12px;
     border:1.5px solid var(--navy);
     background:#FBF9F4;
@@ -238,6 +238,7 @@
       <dl class="hours">
         <div><dt>월·수·금</dt><dd>09:00 ~ 20:00</dd></div>
         <div><dt>화·목·토</dt><dd>09:00 ~ 16:00</dd></div>
+        <div><dt>점심시간</dt><dd>13:00 ~ 14:00</dd></div>
         <div><dt>일·공휴일</dt><dd class="off">휴진</dd></div>
       </dl>
     </section>
